@@ -18,6 +18,11 @@
   </div>
 </div>
 
+## ❗❗ Migrating to Forgejo ❗❗
+
+This profile isn't updated with my latest projects, that you can find here:
+[FORGEJO](https://git.gimbaro.dev/me)
+
 ## 📖 Bio
 
 🦐 I'm Gamberi Elia, a Modena (Italy) located Computer Science Student and Full Stack Web Developer  
